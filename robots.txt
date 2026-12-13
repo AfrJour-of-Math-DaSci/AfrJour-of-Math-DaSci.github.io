@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://afrjour-of-math-dasci.github.io/sitemap.xml

@@ -5,647 +5,75 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AJMDS — African Journal of Mathematics and Data Science</title>
 <meta name="description" content="AJMDS — diamond open-access, peer-reviewed journal in the mathematical and computational sciences, with African problems and African data as a primary focus. Launching Q1 2027.">
+<meta name="author" content="AIRINA-Labs">
+<meta name="theme-color" content="#8a3324">
+
 <link rel="canonical" href="https://afrjour-of-math-dasci.github.io/">
+
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://afrjour-of-math-dasci.github.io/">
 <meta property="og:title" content="AJMDS — African Journal of Mathematics and Data Science">
 <meta property="og:description" content="Diamond open-access peer-reviewed journal in the mathematical and computational sciences. Launching Q1 2027.">
-<meta property="og:image" content="https://afrjour-of-math-dasci.github.io/ajmds-mark.svg">
+<meta property="og:image" content="https://afrjour-of-math-dasci.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="AJMDS — African Journal of Mathematics and Data Science">
 <meta name="twitter:description" content="Diamond open-access peer-reviewed journal in the mathematical and computational sciences. Launching Q1 2027.">
-<meta name="twitter:image" content="https://afrjour-of-math-dasci.github.io/ajmds-mark.svg">
+<meta name="twitter:image" content="https://afrjour-of-math-dasci.github.io/og-image.png">
+
 <script>try{if(localStorage.getItem('ajmds-theme')==='dark')document.documentElement.classList.add('dark')}catch(e){}</script>
+
 <link rel="icon" type="image/svg+xml" href="ajmds-favicon.svg">
+<link rel="alternate" type="application/atom+xml" title="AJMDS updates" href="feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root {
-  --bg: #ffffff;
-  --cream: #faf6ec;
-  --ink: #1a1a1a;
-  --muted: #5a5a5a;
-  --line: #ece8da;
-  --line-strong: #d8d4ca;
+<link rel="stylesheet" href="assets/style.css">
 
-  --burgundy: #8a3324;
-  --burgundy-soft: #c2745f;
-  --green: #2d5a3f;
-  --green-soft: #7ba38a;
-  --orange: #b8531a;
-  --orange-soft: #d99166;
-  --gold: #b07e15;
-  --gold-soft: #d8b463;
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Periodical",
+  "name": "African Journal of Mathematics and Data Science",
+  "alternateName": "AJMDS",
+  "url": "https://afrjour-of-math-dasci.github.io/",
+  "inLanguage": ["en", "fr"],
+  "issn": "pending",
+  "description": "Diamond open-access, peer-reviewed journal in the mathematical and computational sciences, with African problems and African data as a primary focus.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "AIRINA-Labs",
+    "url": "https://github.com/AIRINA-Labs"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isAccessibleForFree": true
 }
-:root.dark {
-  --bg: #161412;
-  --cream: #221f1c;
-  --ink: #f5f0e6;
-  --muted: #a8a8a8;
-  --line: #3a3631;
-  --line-strong: #4a4540;
-
-  --burgundy: #d18a7a;
-  --burgundy-soft: #e0a89a;
-  --green: #7ba38a;
-  --green-soft: #9bc1a6;
-  --orange: #d99166;
-  --orange-soft: #e6ad8a;
-  --gold: #d8b463;
-  --gold-soft: #e8cc8e;
-}
-* { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
-body {
-  font-family: 'IBM Plex Sans', system-ui, sans-serif;
-  background: var(--bg);
-  color: var(--ink);
-  line-height: 1.6;
-  font-size: 16px;
-  -webkit-font-smoothing: antialiased;
-}
-.container { max-width: 1100px; margin: 0 auto; padding: 0 32px; }
-
-/* Header */
-header {
-  border-bottom: 1px solid var(--line);
-  padding: 18px 0;
-  font-size: 14px;
-  background: var(--bg);
-  position: sticky;
-  top: 0;
-  z-index: 50;
-}
-header .container { display: flex; justify-content: space-between; align-items: center; }
-.brand {
-  display: block;
-  line-height: 0;
-}
-.brand img { display: block; height: 52px; width: auto; }
-nav a {
-  color: var(--ink);
-  text-decoration: none;
-  margin-left: 28px;
-  font-size: 14px;
-}
-nav a:hover { color: var(--burgundy); }
-.lang { margin-left: 28px; font-size: 13px; }
-.lang span { font-weight: 600; }
-.lang a { color: var(--muted); margin-left: 6px; text-decoration: none; }
-.lang a:hover { color: var(--burgundy); }
-
-/* Hero — the one cream band */
-.hero {
-  padding: 64px 0 90px;
-  border-bottom: 1px solid var(--line);
-  background: var(--cream);
-  position: relative;
-  overflow: hidden;
-}
-.hero .container { position: relative; z-index: 1; }
-.hero-watermark {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: 620px;
-  height: 620px;
-  opacity: 0.07;
-  pointer-events: none;
-  z-index: 0;
-}
-.hero-watermark img { width: 100%; height: 100%; display: block; }
-:root.dark .hero-watermark { opacity: 0.14; }
-.hero-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  margin-bottom: 56px;
-  gap: 24px;
-}
-.hero h1 {
-  font-family: 'Instrument Serif', Georgia, serif;
-  font-size: 60px;
-  font-weight: 400;
-  line-height: 1.08;
-  letter-spacing: -0.5px;
-  margin-bottom: 28px;
-  max-width: 880px;
-}
-.hero h1 em { color: var(--burgundy); font-style: italic; }
-.hero .tag {
-  font-size: 18px;
-  color: var(--muted);
-  margin-bottom: 36px;
-  max-width: 720px;
-  line-height: 1.55;
-}
-.issn-chip {
-  background: var(--bg);
-  border: 1px solid var(--line-strong);
-  padding: 10px 16px;
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 11px;
-  letter-spacing: 0.08em;
-  color: var(--muted);
-  display: inline-flex;
-  gap: 14px;
-  align-items: center;
-  align-self: center;
-}
-.issn-chip strong { color: var(--burgundy); font-weight: 500; }
-.issn-chip .sep { color: var(--line-strong); }
-
-.emblem {
-  width: 124px;
-  text-align: center;
-  flex-shrink: 0;
-}
-.emblem svg, .emblem img { display: block; margin: 0 auto; width: 104px; height: 104px; }
-.emblem .caption {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 9px;
-  letter-spacing: 0.18em;
-  color: var(--muted);
-  text-transform: uppercase;
-  margin-top: 8px;
-}
-.hero .meta {
-  display: flex;
-  gap: 36px;
-  font-size: 12px;
-  color: var(--muted);
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  margin-top: 56px;
-  border-top: 1px solid var(--line-strong);
-  padding-top: 24px;
-}
-.hero .meta strong { color: var(--ink); font-weight: 500; }
-
-/* Sections */
-section { padding: 90px 0; border-bottom: 1px solid var(--line); background: var(--bg); }
-.eyebrow {
-  font-size: 12px;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-  color: var(--burgundy);
-  margin-bottom: 14px;
-}
-h2 {
-  font-family: 'Instrument Serif', Georgia, serif;
-  font-size: 38px;
-  font-weight: 400;
-  margin-bottom: 28px;
-  letter-spacing: -0.3px;
-}
-p { max-width: 720px; margin-bottom: 16px; line-height: 1.65; }
-
-/* Application areas — color-coded ribbon (green=earth/life, orange=society) */
-.areas {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 0;
-  margin-top: 36px;
-  border-top: 1px solid var(--line);
-}
-.area {
-  border-right: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-  padding: 28px 32px 28px 36px;
-  position: relative;
-  background: var(--bg);
-}
-.area:nth-child(2n) { border-right: none; }
-.area::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 28px;
-  bottom: 28px;
-  width: 5px;
-  background: var(--line-strong);
-}
-.area.green::before { background: var(--green); }
-.area.orange::before { background: var(--orange); }
-.area .num {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 12px;
-  margin-bottom: 8px;
-  letter-spacing: 0.08em;
-}
-.area.green .num { color: var(--green); }
-.area.orange .num { color: var(--orange); }
-.area .name {
-  font-family: 'Instrument Serif', Georgia, serif;
-  font-size: 22px;
-  margin-bottom: 8px;
-  line-height: 1.25;
-}
-.area .desc {
-  font-size: 14px;
-  color: var(--muted);
-  line-height: 1.55;
-}
-
-/* Legend strip under the areas */
-.legend {
-  display: flex;
-  gap: 28px;
-  margin-top: 24px;
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 11px;
-  letter-spacing: 0.06em;
-  color: var(--muted);
-  text-transform: uppercase;
-}
-.legend span { display: inline-flex; align-items: center; gap: 8px; }
-.legend .sw { width: 10px; height: 10px; display: inline-block; }
-.sw.green { background: var(--green); }
-.sw.orange { background: var(--orange); }
-.sw.gold { background: var(--gold); }
-.sw.burgundy { background: var(--burgundy); }
-
-/* Editorial sections grid */
-.sections-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 0;
-  margin-top: 32px;
-  border-top: 1px solid var(--line);
-  border-left: 1px solid var(--line);
-}
-.sec-card {
-  background: transparent;
-  padding: 0;
-  border-right: none;
-  border-bottom: none;
-  perspective: 1200px;
-  min-height: 240px;
-  cursor: pointer;
-  outline: none;
-}
-.sec-card-inner {
-  position: relative;
-  width: 100%;
-  height: 100%;
-  min-height: 240px;
-  transition: transform 0.55s ease;
-  transform-style: preserve-3d;
-}
-.sec-card:hover .sec-card-inner,
-.sec-card:focus-visible .sec-card-inner,
-.sec-card.flipped .sec-card-inner {
-  transform: rotateY(180deg);
-}
-.sec-card-front, .sec-card-back {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  padding: 32px 28px;
-  -webkit-backface-visibility: hidden;
-  backface-visibility: hidden;
-  border-right: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-  display: flex;
-  flex-direction: column;
-  box-sizing: border-box;
-}
-.sec-card-front { background: var(--bg); }
-.sec-card-back {
-  background: var(--ink);
-  color: var(--cream);
-  transform: rotateY(180deg);
-  justify-content: space-between;
-  border-right-color: var(--ink);
-  border-bottom-color: var(--ink);
-}
-.sec-card-back .label {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 11px;
-  color: var(--gold-soft);
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  margin-bottom: 14px;
-}
-.sec-card-back .heading {
-  font-family: 'Instrument Serif', Georgia, serif;
-  font-size: 22px;
-  line-height: 1.25;
-  margin-bottom: 12px;
-  color: var(--cream);
-}
-.sec-card-back .meta-text {
-  font-size: 13px;
-  line-height: 1.55;
-  opacity: 0.75;
-}
-.sec-card-back .back-cta {
-  font-size: 11px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--gold-soft);
-  text-decoration: none;
-  margin-top: 18px;
-  padding-top: 14px;
-  border-top: 1px solid rgba(255, 255, 255, 0.15);
-  font-weight: 600;
-  align-self: stretch;
-  transition: color 0.15s;
-}
-.sec-card-back .back-cta:hover { color: var(--cream); }
-.sec-card .num {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 11px;
-  letter-spacing: 0.1em;
-  margin-bottom: 14px;
-  font-weight: 500;
-}
-.sec-card.gold .num { color: var(--gold); }
-.sec-card.burgundy .num { color: var(--burgundy); }
-.sec-card h4 {
-  font-family: 'Instrument Serif', Georgia, serif;
-  font-size: 22px;
-  font-weight: 400;
-  margin-bottom: 12px;
-  line-height: 1.2;
-}
-.sec-card p {
-  font-size: 14px;
-  color: var(--muted);
-  margin: 0;
-}
-
-/* Editorial board placeholder */
-.board-note {
-  background: var(--cream);
-  border-left: 3px solid var(--burgundy);
-  padding: 28px 32px;
-  font-size: 15px;
-  color: var(--muted);
-  margin-top: 16px;
-  max-width: 760px;
-  line-height: 1.7;
-}
-.board-note strong { color: var(--ink); }
-
-/* CTA */
-.cta {
-  background: var(--ink);
-  color: var(--cream);
-  padding: 56px 48px;
-  margin-top: 40px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 40px;
-  flex-wrap: wrap;
-}
-.cta .hd {
-  font-size: 12px;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-  color: var(--gold-soft);
-  margin-bottom: 10px;
-}
-.cta .ttl {
-  font-family: 'Instrument Serif', Georgia, serif;
-  font-size: 26px;
-  line-height: 1.25;
-  max-width: 480px;
-}
-.cta-form {
-  display: flex;
-  gap: 0;
-  min-width: 360px;
-  flex: 1;
-  max-width: 460px;
-}
-.cta-form input {
-  flex: 1;
-  background: transparent;
-  border: 1px solid var(--cream);
-  border-right: none;
-  color: var(--cream);
-  padding: 14px 18px;
-  font-family: inherit;
-  font-size: 14px;
-  outline: none;
-}
-.cta-form input::placeholder { color: rgba(250, 246, 236, 0.5); }
-.cta-form input:focus { border-color: var(--gold-soft); }
-.cta-form button {
-  background: var(--gold);
-  color: var(--ink);
-  border: 1px solid var(--gold);
-  padding: 14px 22px;
-  font-family: inherit;
-  font-size: 14px;
-  font-weight: 500;
-  letter-spacing: 0.04em;
-  cursor: pointer;
-  transition: background 0.15s;
-  white-space: nowrap;
-}
-.cta-form button:hover { background: var(--gold-soft); border-color: var(--gold-soft); }
-
-.cta-secondary {
-  margin-top: 24px;
-  font-size: 13px;
-  color: var(--muted);
-}
-.cta-secondary a {
-  color: var(--burgundy);
-  text-decoration: none;
-  border-bottom: 1px solid var(--burgundy);
-  padding-bottom: 2px;
-}
-.cta-secondary a:hover { color: var(--burgundy-soft); border-bottom-color: var(--burgundy-soft); }
-
-/* Footer */
-footer {
-  padding: 56px 0 40px;
-  font-size: 13px;
-  color: var(--muted);
-  background: var(--bg);
-  border-top: 1px solid var(--line);
-}
-footer .container { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 24px; }
-footer a { color: var(--muted); text-decoration: underline; text-decoration-color: var(--line-strong); }
-footer a:hover { color: var(--burgundy); text-decoration-color: var(--burgundy); }
-.foot-brand strong { color: var(--burgundy); font-weight: 500; }
-.foot-brand { text-align: right; }
-.foot-brand img { display: block; max-width: 320px; width: 100%; margin-bottom: 14px; margin-left: auto; }
-.foot-meta { font-size: 13px; color: var(--muted); line-height: 1.6; }
-
-@media (max-width: 720px) {
-  .hero { padding: 80px 0 60px; }
-  .hero h1 { font-size: 40px; }
-  h2 { font-size: 28px; }
-  .areas { grid-template-columns: 1fr; }
-  .area { border-right: none !important; }
-  .hero-top { flex-direction: column; align-items: flex-start; gap: 24px; margin-bottom: 40px; }
-  .emblem { text-align: left; }
-  .emblem svg { margin: 0; }
-  .cta { padding: 40px 28px; }
-  .cta-form { min-width: 0; width: 100%; }
-  nav a { display: none; }
-  .lang { display: none; }
-  .legend { flex-wrap: wrap; gap: 14px 20px; }
-}
-
-/* === Section card icons === */
-.sec-icon {
-  width: 44px;
-  height: 44px;
-  margin-bottom: 18px;
-  color: var(--burgundy);
-}
-.sec-card.gold .sec-icon { color: var(--gold); }
-.sec-card.burgundy .sec-icon { color: var(--burgundy); }
-.sec-icon svg { width: 100%; height: 100%; display: block; }
-
-/* === Dark mode toggle === */
-.theme-toggle {
-  background: none;
-  border: 1px solid var(--line);
-  cursor: pointer;
-  padding: 6px 8px;
-  margin-left: 24px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 3px;
-  color: var(--ink);
-  transition: border-color 0.15s, color 0.15s;
-}
-.theme-toggle:hover { border-color: var(--burgundy); color: var(--burgundy); }
-.theme-toggle svg { width: 16px; height: 16px; display: block; }
-:root:not(.dark) .theme-toggle .moon-icon { display: none; }
-:root.dark .theme-toggle .sun-icon { display: none; }
-
-/* === Language switcher === */
-.lang {
-  margin-left: 24px;
-  font-size: 13px;
-  display: inline-flex;
-  gap: 6px;
-  align-items: center;
-}
-.lang a {
-  color: var(--muted);
-  text-decoration: none;
-  cursor: pointer;
-  padding: 3px 6px;
-  border-radius: 2px;
-  transition: color 0.15s, background 0.15s;
-}
-.lang a.active {
-  color: var(--ink);
-  font-weight: 600;
-}
-.lang a:hover { color: var(--burgundy); }
-.lang .sep { color: var(--line-strong); }
-
-/* === Dark mode adjustments === */
-:root.dark .brand img,
-:root.dark .foot-brand img,
-:root.dark .emblem img {
-  filter: brightness(0.95) saturate(1.1);
-}
-
-/* === Indexing strip === */
-.indexing-strip {
-  background: var(--cream);
-  border-bottom: 1px solid var(--line);
-  padding: 14px 0;
-}
-.indexing-strip .container {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px;
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 11px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-.indexing-strip .label { color: var(--burgundy); font-weight: 500; }
-.indexing-strip .sep { color: var(--line-strong); }
-.indexing-strip .entry { color: var(--ink); font-weight: 500; }
-
-/* === Editorial-criterion callout === */
-.criterion {
-  border-left: 3px solid var(--gold);
-  padding: 4px 0 4px 18px;
-  margin: 22px 0 26px;
-  max-width: 720px;
-  font-size: 16px;
-  color: var(--ink);
-  line-height: 1.6;
-}
-
-/* === News / updates === */
-.news-list {
-  margin-top: 28px;
-  border-top: 1px solid var(--line);
-}
-.news-item {
-  display: grid;
-  grid-template-columns: 160px 1fr;
-  gap: 24px;
-  padding: 20px 0;
-  border-bottom: 1px solid var(--line);
-  align-items: baseline;
-}
-.news-item .date {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 12px;
-  letter-spacing: 0.08em;
-  color: var(--burgundy);
-  text-transform: uppercase;
-}
-.news-item .entry {
-  font-size: 15px;
-  line-height: 1.55;
-  color: var(--ink);
-}
-.news-item code {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 13px;
-  color: var(--burgundy);
-  background: var(--cream);
-  padding: 1px 5px;
-  border-radius: 2px;
-}
-@media (max-width: 720px) {
-  .news-item { grid-template-columns: 1fr; gap: 4px; }
-}
-</style>
+</script>
 </head>
 <body>
+
+<a href="#main" class="skip-link">Skip to content</a>
 
 <header>
   <div class="container">
     <a href="/" class="brand" aria-label="AJMDS — African Journal of Mathematics and Data Science">
       <img src="ajmds-logo.svg" alt="AJMDS">
     </a>
-    <nav>
-      <a href="#scope" data-en="Scope" data-fr="Portée">Scope</a>
-      <a href="#sections" data-en="Sections" data-fr="Sections">Sections</a>
-      <a href="#board" data-en="Editorial Board" data-fr="Comité éditorial">Editorial Board</a>
-      <a href="#news" data-en="Updates" data-fr="Actualités">Updates</a>
-      <a href="#authors" data-en="Authors" data-fr="Auteurs">Authors</a>
+    <nav aria-label="Primary">
+      <div class="nav-links">
+        <a href="#scope" class="nav-link" data-en="Scope" data-fr="Portée">Scope</a>
+        <a href="#sections" class="nav-link" data-en="Sections" data-fr="Sections">Sections</a>
+        <a href="about.html" class="nav-link" data-en="About" data-fr="À propos">About</a>
+        <a href="policies.html" class="nav-link" data-en="Policies" data-fr="Politiques">Policies</a>
+        <a href="submit.html" class="nav-link" data-en="Submit" data-fr="Soumettre">Submit</a>
+      </div>
       <button class="theme-toggle" aria-label="Toggle dark mode" id="themeToggle">
-        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <circle cx="12" cy="12" r="4"/>
           <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
         </svg>
-        <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
         </svg>
       </button>
@@ -654,9 +82,12 @@ footer a:hover { color: var(--burgundy); text-decoration-color: var(--burgundy);
         <span class="sep">·</span>
         <a href="#" id="langFR">FR</a>
       </span>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
     </nav>
   </div>
 </header>
+
+<main id="main">
 
 <div class="hero">
   <div class="hero-watermark" aria-hidden="true">
@@ -665,20 +96,20 @@ footer a:hover { color: var(--burgundy); text-decoration-color: var(--burgundy);
   <div class="container">
     <div class="hero-top">
       <div class="issn-chip">
-        <span><strong>Inaugural issue</strong></span>
+        <span><strong data-en="Inaugural issue" data-fr="Numéro inaugural">Inaugural issue</strong></span>
         <span class="sep">|</span>
         <span>Q1 2027</span>
         <span class="sep">|</span>
-        <span>ISSN pending</span>
+        <span data-en="ISSN pending" data-fr="ISSN en cours">ISSN pending</span>
       </div>
     </div>
     <h1 data-en='The mathematical and computational sciences, <em>rooted in African challenges.</em>' data-fr='Les sciences mathématiques et computationnelles, <em>ancrées dans les défis africains.</em>'>The mathematical and computational sciences, <em>rooted in African challenges.</em></h1>
     <p class="tag" data-en="An international, peer-reviewed journal in Diamond Open Access. We cover the mathematical and computational sciences — pure and applied math, statistics, theoretical computer science, optimization, ML and AI, scientific software, data science — and we treat African problems and African data as a primary focus, not a footnote." data-fr="Une revue internationale à comité de lecture, en libre accès « diamant ». Nous couvrons les sciences mathématiques et computationnelles — mathématiques pures et appliquées, statistique, informatique théorique, optimisation, ML et IA, génie logiciel scientifique, science des données — et nous traitons les problèmes et les données africains comme un axe central, pas comme une note de bas de page.">An international, peer-reviewed journal in Diamond Open Access. We cover the mathematical and computational sciences — pure and applied math, statistics, theoretical computer science, optimization, ML and AI, scientific software, data science — and we treat African problems and African data as a primary focus, not a footnote.</p>
     <div class="meta">
-      <span><strong>License</strong> &nbsp;&nbsp; CC BY 4.0</span>
-      <span><strong>Model</strong> &nbsp;&nbsp; Diamond Open Access</span>
-      <span><strong>Languages</strong> &nbsp;&nbsp; English · French</span>
-      <span><strong>Time to first decision</strong> &nbsp;&nbsp; 16 weeks (target)</span>
+      <span><strong data-en="License" data-fr="Licence">License</strong> &nbsp;&nbsp; CC BY 4.0</span>
+      <span><strong data-en="Model" data-fr="Modèle">Model</strong> &nbsp;&nbsp; <span data-en="Diamond Open Access" data-fr="Diamant — libre accès">Diamond Open Access</span></span>
+      <span><strong data-en="Languages" data-fr="Langues">Languages</strong> &nbsp;&nbsp; <span data-en="English · French" data-fr="Anglais · Français">English · French</span></span>
+      <span><strong data-en="Time to first decision" data-fr="Délai première décision">Time to first decision</strong> &nbsp;&nbsp; <span data-en="16 weeks (target)" data-fr="16 semaines (cible)">16 weeks (target)</span></span>
     </div>
   </div>
 </div>
@@ -703,48 +134,48 @@ footer a:hover { color: var(--burgundy); text-decoration-color: var(--burgundy);
   <div class="container">
     <div class="eyebrow" data-en="Aims &amp; Scope" data-fr="Objectifs et portée">Aims &amp; Scope</div>
     <h2 data-en="What we publish" data-fr="Ce que nous publions">What we publish</h2>
-    <p>The work we print has to be methodologically rigorous and societally relevant — across pure and applied math, statistics, theoretical computer science, optimization, ML and AI, scientific software, and data science. We take full research articles, short notes, surveys, software papers, and data papers. Every submission has to show a clear mathematical, statistical, algorithmic, or computational contribution. Purely descriptive applied work is out of scope.</p>
-    <p class="criterion">We assess methodological correctness and the clarity of the contribution — not prospective citation impact, topical fashion, or fit with editor priors.</p>
-    <p>The journal runs bilingually: English is primary, French submissions are accepted with an extended English abstract.</p>
+    <p data-en="The work we print has to be methodologically rigorous and societally relevant — across pure and applied math, statistics, theoretical computer science, optimization, ML and AI, scientific software, and data science. We take full research articles, short notes, surveys, software papers, and data papers. Every submission has to show a clear mathematical, statistical, algorithmic, or computational contribution. Purely descriptive applied work is out of scope." data-fr="Le travail que nous publions doit être méthodologiquement rigoureux et socialement pertinent — en mathématiques pures et appliquées, statistique, informatique théorique, optimisation, ML et IA, génie logiciel scientifique, et science des données. Nous acceptons des articles de recherche complets, des notes courtes, des articles de synthèse, des articles de logiciel et des articles de données. Chaque soumission doit présenter une contribution mathématique, statistique, algorithmique ou computationnelle claire. Les travaux purement descriptifs sortent du périmètre.">The work we print has to be methodologically rigorous and societally relevant — across pure and applied math, statistics, theoretical computer science, optimization, ML and AI, scientific software, and data science. We take full research articles, short notes, surveys, software papers, and data papers. Every submission has to show a clear mathematical, statistical, algorithmic, or computational contribution. Purely descriptive applied work is out of scope.</p>
+    <p class="criterion" data-en="We assess methodological correctness and the clarity of the contribution — not prospective citation impact, topical fashion, or fit with editor priors." data-fr="Nous évaluons la correction méthodologique et la clarté de la contribution — pas l'impact de citation prospectif, la mode thématique, ou l'adéquation aux préjugés de l'éditeur.">We assess methodological correctness and the clarity of the contribution — not prospective citation impact, topical fashion, or fit with editor priors.</p>
+    <p data-en="The journal runs bilingually: English is primary, French submissions are accepted with an extended English abstract." data-fr="La revue est bilingue : l'anglais est la langue principale, les soumissions en français sont acceptées avec un résumé étendu en anglais.">The journal runs bilingually: English is primary, French submissions are accepted with an extended English abstract.</p>
 
     <div class="areas">
       <div class="area green">
-        <div class="num">01 · EARTH &amp; LIFE</div>
-        <div class="name">Public health &amp; mathematical epidemiology</div>
-        <div class="desc">Compartmental and spatial models, surveillance analytics, infectious-disease forecasting under data scarcity.</div>
+        <div class="num" data-en="01 · EARTH &amp; LIFE" data-fr="01 · TERRE &amp; VIVANT">01 · EARTH &amp; LIFE</div>
+        <div class="name" data-en="Public health &amp; mathematical epidemiology" data-fr="Santé publique &amp; épidémiologie mathématique">Public health &amp; mathematical epidemiology</div>
+        <div class="desc" data-en="Compartmental and spatial models, surveillance analytics, infectious-disease forecasting under data scarcity." data-fr="Modèles compartimentaux et spatiaux, analytique de surveillance, prévision des maladies infectieuses en régime de données rares.">Compartmental and spatial models, surveillance analytics, infectious-disease forecasting under data scarcity.</div>
       </div>
       <div class="area orange">
-        <div class="num">02 · SOCIETY</div>
-        <div class="name">Education &amp; learning analytics</div>
-        <div class="desc">Cognitive modeling, item response theory, evaluation of educational interventions and learning trajectories.</div>
+        <div class="num" data-en="02 · SOCIETY" data-fr="02 · SOCIÉTÉ">02 · SOCIETY</div>
+        <div class="name" data-en="Education &amp; learning analytics" data-fr="Éducation &amp; analytique de l'apprentissage">Education &amp; learning analytics</div>
+        <div class="desc" data-en="Cognitive modeling, item response theory, evaluation of educational interventions and learning trajectories." data-fr="Modélisation cognitive, théorie de la réponse aux items, évaluation des interventions éducatives et des trajectoires d'apprentissage.">Cognitive modeling, item response theory, evaluation of educational interventions and learning trajectories.</div>
       </div>
       <div class="area green">
-        <div class="num">03 · EARTH &amp; LIFE</div>
-        <div class="name">Agriculture &amp; remote sensing</div>
-        <div class="desc">Earth observation, precision agriculture, yield prediction, food-security analytics.</div>
+        <div class="num" data-en="03 · EARTH &amp; LIFE" data-fr="03 · TERRE &amp; VIVANT">03 · EARTH &amp; LIFE</div>
+        <div class="name" data-en="Agriculture &amp; remote sensing" data-fr="Agriculture &amp; télédétection">Agriculture &amp; remote sensing</div>
+        <div class="desc" data-en="Earth observation, precision agriculture, yield prediction, food-security analytics." data-fr="Observation de la Terre, agriculture de précision, prévision des rendements, analytique de sécurité alimentaire.">Earth observation, precision agriculture, yield prediction, food-security analytics.</div>
       </div>
       <div class="area green">
-        <div class="num">04 · EARTH &amp; LIFE</div>
-        <div class="name">Climate &amp; environment</div>
-        <div class="desc">Regional climate modeling, downscaling, hydrology, ecosystem and natural-resource management.</div>
+        <div class="num" data-en="04 · EARTH &amp; LIFE" data-fr="04 · TERRE &amp; VIVANT">04 · EARTH &amp; LIFE</div>
+        <div class="name" data-en="Climate &amp; environment" data-fr="Climat &amp; environnement">Climate &amp; environment</div>
+        <div class="desc" data-en="Regional climate modeling, downscaling, hydrology, ecosystem and natural-resource management." data-fr="Modélisation climatique régionale, descente d'échelle, hydrologie, gestion des écosystèmes et des ressources naturelles.">Regional climate modeling, downscaling, hydrology, ecosystem and natural-resource management.</div>
       </div>
       <div class="area orange">
-        <div class="num">05 · SOCIETY</div>
-        <div class="name">Inclusive finance &amp; mobile money</div>
-        <div class="desc">Credit scoring under sparse data, index-based insurance, digital-finance behavioral analytics.</div>
+        <div class="num" data-en="05 · SOCIETY" data-fr="05 · SOCIÉTÉ">05 · SOCIETY</div>
+        <div class="name" data-en="Inclusive finance &amp; mobile money" data-fr="Finance inclusive &amp; monnaie mobile">Inclusive finance &amp; mobile money</div>
+        <div class="desc" data-en="Credit scoring under sparse data, index-based insurance, digital-finance behavioral analytics." data-fr="Scoring de crédit en régime de données rares, assurance indicielle, analytique comportementale de la finance numérique.">Credit scoring under sparse data, index-based insurance, digital-finance behavioral analytics.</div>
       </div>
       <div class="area orange">
-        <div class="num">06 · SOCIETY</div>
-        <div class="name">Data-driven public policy</div>
-        <div class="desc">Causal inference for program evaluation, algorithmic governance, accountability of decision systems.</div>
+        <div class="num" data-en="06 · SOCIETY" data-fr="06 · SOCIÉTÉ">06 · SOCIETY</div>
+        <div class="name" data-en="Data-driven public policy" data-fr="Politique publique guidée par les données">Data-driven public policy</div>
+        <div class="desc" data-en="Causal inference for program evaluation, algorithmic governance, accountability of decision systems." data-fr="Inférence causale pour l'évaluation de programmes, gouvernance algorithmique, redevabilité des systèmes de décision.">Causal inference for program evaluation, algorithmic governance, accountability of decision systems.</div>
       </div>
     </div>
 
     <div class="legend">
-      <span><span class="sw green"></span> Earth &amp; Life sciences</span>
-      <span><span class="sw orange"></span> Society &amp; economy</span>
-      <span><span class="sw gold"></span> Methodological foundations</span>
-      <span><span class="sw burgundy"></span> Cross-cutting</span>
+      <span><span class="sw green"></span> <span data-en="Earth &amp; Life sciences" data-fr="Sciences de la Terre &amp; du Vivant">Earth &amp; Life sciences</span></span>
+      <span><span class="sw orange"></span> <span data-en="Society &amp; economy" data-fr="Société &amp; économie">Society &amp; economy</span></span>
+      <span><span class="sw gold"></span> <span data-en="Methodological foundations" data-fr="Fondations méthodologiques">Methodological foundations</span></span>
+      <span><span class="sw burgundy"></span> <span data-en="Cross-cutting" data-fr="Transversal">Cross-cutting</span></span>
     </div>
   </div>
 </section>
@@ -753,7 +184,7 @@ footer a:hover { color: var(--burgundy); text-decoration-color: var(--burgundy);
   <div class="container">
     <div class="eyebrow" data-en="Editorial sections" data-fr="Sections éditoriales">Editorial sections</div>
     <h2 data-en="Seven sections, one rigor standard." data-fr="Sept sections, un seul standard de rigueur.">Seven sections, one rigor standard.</h2>
-    <p>Each section is led by one section editor with 2 to 4 associate editors. Every paper is evaluated against the same methodological bar, regardless of application domain.</p>
+    <p data-en="Each section is led by one section editor with 2 to 4 associate editors. Every paper is evaluated against the same methodological bar, regardless of application domain." data-fr="Chaque section est dirigée par un éditeur de section accompagné de 2 à 4 éditeurs associés. Tout article est évalué selon le même standard méthodologique, quel que soit le domaine d'application.">Each section is led by one section editor with 2 to 4 associate editors. Every paper is evaluated against the same methodological bar, regardless of application domain.</p>
 
     <div class="sections-grid">
       <div class="sec-card gold" tabindex="0">
@@ -761,16 +192,16 @@ footer a:hover { color: var(--burgundy); text-decoration-color: var(--burgundy);
           <div class="sec-card-front">
             <div class="sec-icon" aria-hidden="true"><svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="30" cy="30" r="22"/><polygon points="30,12 47,40 13,40"/></svg></div>
             <div class="num">SEC 01 · FOUNDATIONS</div>
-            <h4>Pure and Applied Mathematics</h4>
-            <p>Algebra, analysis, geometry, topology, number theory, combinatorics, mathematical logic — and applied mathematics across the broader sciences.</p>
+            <h4 data-en="Pure and Applied Mathematics" data-fr="Mathématiques pures et appliquées">Pure and Applied Mathematics</h4>
+            <p data-en="Algebra, analysis, geometry, topology, number theory, combinatorics, mathematical logic — and applied mathematics across the broader sciences." data-fr="Algèbre, analyse, géométrie, topologie, théorie des nombres, combinatoire, logique mathématique — et mathématiques appliquées aux autres sciences.">Algebra, analysis, geometry, topology, number theory, combinatorics, mathematical logic — and applied mathematics across the broader sciences.</p>
           </div>
           <div class="sec-card-back">
             <div>
-              <div class="label">SEC 01 · Status</div>
-              <div class="heading">Section editor: to be announced</div>
-              <div class="meta-text">Submissions open at launch (Q4 2026).</div>
+              <div class="label" data-en="We look for" data-fr="Ce que nous cherchons">We look for</div>
+              <div class="heading" data-en="Original theorems. Proofs that reframe. Unifying frameworks." data-fr="Théorèmes originaux. Preuves qui recadrent. Cadres unificateurs.">Original theorems. Proofs that reframe. Unifying frameworks.</div>
+              <div class="meta-text" data-en="Expository work only when it genuinely reorganizes a field." data-fr="Les articles d'exposition seulement s'ils réorganisent vraiment un champ.">Expository work only when it genuinely reorganizes a field.</div>
             </div>
-            <a class="back-cta" href="#authors">Submit to this section →</a>
+            <a class="back-cta" href="submit.html" data-en="Submit to this section →" data-fr="Soumettre à cette section →">Submit to this section →</a>
           </div>
         </div>
       </div>
@@ -779,16 +210,16 @@ footer a:hover { color: var(--burgundy); text-decoration-color: var(--burgundy);
           <div class="sec-card-front">
             <div class="sec-icon" aria-hidden="true"><svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M 5 45 Q 16 45 21 36 Q 26 22 30 16 Q 34 22 39 36 Q 44 45 55 45"/><line x1="5" y1="45" x2="55" y2="45" stroke-width="1"/><line x1="30" y1="16" x2="30" y2="45" stroke-width="0.8" stroke-dasharray="2 2"/></svg></div>
             <div class="num">SEC 02 · FOUNDATIONS</div>
-            <h4>Probability, Statistics, and Statistical Learning</h4>
-            <p>Probability theory, mathematical statistics, computational statistics, Bayesian inference, causal inference, generalization theory.</p>
+            <h4 data-en="Probability, Statistics, and Statistical Learning" data-fr="Probabilité, statistique et apprentissage statistique">Probability, Statistics, and Statistical Learning</h4>
+            <p data-en="Probability theory, mathematical statistics, computational statistics, Bayesian inference, causal inference, generalization theory." data-fr="Théorie des probabilités, statistique mathématique, statistique computationnelle, inférence bayésienne, inférence causale, théorie de la généralisation.">Probability theory, mathematical statistics, computational statistics, Bayesian inference, causal inference, generalization theory.</p>
           </div>
           <div class="sec-card-back">
             <div>
-              <div class="label">SEC 02 · Status</div>
-              <div class="heading">Section editor: to be announced</div>
-              <div class="meta-text">Submissions open at launch (Q4 2026).</div>
+              <div class="label" data-en="We look for" data-fr="Ce que nous cherchons">We look for</div>
+              <div class="heading" data-en="New methodology with convergence or consistency analysis. Real data, explicit identification." data-fr="Méthodologie nouvelle avec analyse de convergence ou cohérence. Données réelles, identification explicite.">New methodology with convergence or consistency analysis. Real data, explicit identification.</div>
+              <div class="meta-text" data-en="Case studies welcome when the method is the contribution." data-fr="Études de cas bienvenues quand la méthode est la contribution.">Case studies welcome when the method is the contribution.</div>
             </div>
-            <a class="back-cta" href="#authors">Submit to this section →</a>
+            <a class="back-cta" href="submit.html" data-en="Submit to this section →" data-fr="Soumettre à cette section →">Submit to this section →</a>
           </div>
         </div>
       </div>
@@ -797,16 +228,16 @@ footer a:hover { color: var(--burgundy); text-decoration-color: var(--burgundy);
           <div class="sec-card-front">
             <div class="sec-icon" aria-hidden="true"><svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.2"><ellipse cx="30" cy="30" rx="22" ry="14"/><ellipse cx="30" cy="30" rx="16" ry="10"/><ellipse cx="30" cy="30" rx="10" ry="6"/><circle cx="30" cy="30" r="2" fill="currentColor"/></svg></div>
             <div class="num">SEC 03 · FOUNDATIONS</div>
-            <h4>Optimization, Numerical Methods, and Scientific Computing</h4>
-            <p>Convex and non-convex optimization, stochastic methods, numerical linear algebra, scientific computing, randomized algorithms.</p>
+            <h4 data-en="Optimization, Numerical Methods, and Scientific Computing" data-fr="Optimisation, méthodes numériques et calcul scientifique">Optimization, Numerical Methods, and Scientific Computing</h4>
+            <p data-en="Convex and non-convex optimization, stochastic methods, numerical linear algebra, scientific computing, randomized algorithms." data-fr="Optimisation convexe et non-convexe, méthodes stochastiques, algèbre linéaire numérique, calcul scientifique, algorithmes randomisés.">Convex and non-convex optimization, stochastic methods, numerical linear algebra, scientific computing, randomized algorithms.</p>
           </div>
           <div class="sec-card-back">
             <div>
-              <div class="label">SEC 03 · Status</div>
-              <div class="heading">Section editor: to be announced</div>
-              <div class="meta-text">Submissions open at launch (Q4 2026).</div>
+              <div class="label" data-en="We look for" data-fr="Ce que nous cherchons">We look for</div>
+              <div class="heading" data-en="Algorithms with proven rates. Reproducible benchmarks. Stability and complexity analysis." data-fr="Algorithmes avec vitesses prouvées. Benchmarks reproductibles. Analyse de stabilité et complexité.">Algorithms with proven rates. Reproducible benchmarks. Stability and complexity analysis.</div>
+              <div class="meta-text" data-en="Numerical claims need code, seeds, and hardware disclosure." data-fr="Toute affirmation numérique exige code, graines, et matériel divulgué.">Numerical claims need code, seeds, and hardware disclosure.</div>
             </div>
-            <a class="back-cta" href="#authors">Submit to this section →</a>
+            <a class="back-cta" href="submit.html" data-en="Submit to this section →" data-fr="Soumettre à cette section →">Submit to this section →</a>
           </div>
         </div>
       </div>
@@ -815,16 +246,16 @@ footer a:hover { color: var(--burgundy); text-decoration-color: var(--burgundy);
           <div class="sec-card-front">
             <div class="sec-icon" aria-hidden="true"><svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><g fill="currentColor"><circle cx="30" cy="14" r="3.5"/><circle cx="18" cy="30" r="3"/><circle cx="42" cy="30" r="3"/><circle cx="12" cy="46" r="2.5"/><circle cx="24" cy="46" r="2.5"/><circle cx="36" cy="46" r="2.5"/><circle cx="48" cy="46" r="2.5"/></g><g stroke="currentColor" stroke-width="1" fill="none"><line x1="30" y1="14" x2="18" y2="30"/><line x1="30" y1="14" x2="42" y2="30"/><line x1="18" y1="30" x2="12" y2="46"/><line x1="18" y1="30" x2="24" y2="46"/><line x1="42" y1="30" x2="36" y2="46"/><line x1="42" y1="30" x2="48" y2="46"/></g></svg></div>
             <div class="num">SEC 04 · FOUNDATIONS</div>
-            <h4>Theoretical Computer Science and Algorithms</h4>
-            <p>Algorithms, complexity, formal methods, cryptography, programming-language theory, computability.</p>
+            <h4 data-en="Theoretical Computer Science and Algorithms" data-fr="Informatique théorique et algorithmique">Theoretical Computer Science and Algorithms</h4>
+            <p data-en="Algorithms, complexity, formal methods, cryptography, programming-language theory, computability." data-fr="Algorithmique, complexité, méthodes formelles, cryptographie, théorie des langages de programmation, calculabilité.">Algorithms, complexity, formal methods, cryptography, programming-language theory, computability.</p>
           </div>
           <div class="sec-card-back">
             <div>
-              <div class="label">SEC 04 · Status</div>
-              <div class="heading">Section editor: to be announced</div>
-              <div class="meta-text">Submissions open at launch (Q4 2026).</div>
+              <div class="label" data-en="We look for" data-fr="Ce que nous cherchons">We look for</div>
+              <div class="heading" data-en="Correctness proofs. Tight complexity bounds. Hardness results. Mechanized verification." data-fr="Preuves de correction. Bornes de complexité serrées. Résultats de difficulté. Vérification mécanisée.">Correctness proofs. Tight complexity bounds. Hardness results. Mechanized verification.</div>
+              <div class="meta-text" data-en="Implementation details count — but the theorem leads." data-fr="Les détails d'implémentation comptent — mais le théorème mène.">Implementation details count — but the theorem leads.</div>
             </div>
-            <a class="back-cta" href="#authors">Submit to this section →</a>
+            <a class="back-cta" href="submit.html" data-en="Submit to this section →" data-fr="Soumettre à cette section →">Submit to this section →</a>
           </div>
         </div>
       </div>
@@ -833,16 +264,16 @@ footer a:hover { color: var(--burgundy); text-decoration-color: var(--burgundy);
           <div class="sec-card-front">
             <div class="sec-icon" aria-hidden="true"><svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><g stroke="currentColor" stroke-width="0.5" opacity="0.5"><line x1="10" y1="15" x2="30" y2="10"/><line x1="10" y1="15" x2="30" y2="23"/><line x1="10" y1="30" x2="30" y2="10"/><line x1="10" y1="30" x2="30" y2="23"/><line x1="10" y1="30" x2="30" y2="37"/><line x1="10" y1="30" x2="30" y2="50"/><line x1="10" y1="45" x2="30" y2="37"/><line x1="10" y1="45" x2="30" y2="50"/><line x1="30" y1="10" x2="50" y2="20"/><line x1="30" y1="23" x2="50" y2="20"/><line x1="30" y1="23" x2="50" y2="40"/><line x1="30" y1="37" x2="50" y2="20"/><line x1="30" y1="37" x2="50" y2="40"/><line x1="30" y1="50" x2="50" y2="40"/></g><g fill="currentColor"><circle cx="10" cy="15" r="2.5"/><circle cx="10" cy="30" r="2.5"/><circle cx="10" cy="45" r="2.5"/><circle cx="30" cy="10" r="2.5"/><circle cx="30" cy="23" r="2.5"/><circle cx="30" cy="37" r="2.5"/><circle cx="30" cy="50" r="2.5"/><circle cx="50" cy="20" r="2.5"/><circle cx="50" cy="40" r="2.5"/></g></svg></div>
             <div class="num">SEC 05 · FOUNDATIONS</div>
-            <h4>Machine Learning and Artificial Intelligence</h4>
-            <p>Deep learning, reinforcement learning, foundation models, alignment, geometric and equivariant ML, learning under data scarcity.</p>
+            <h4 data-en="Machine Learning and Artificial Intelligence" data-fr="Apprentissage machine et intelligence artificielle">Machine Learning and Artificial Intelligence</h4>
+            <p data-en="Deep learning, reinforcement learning, foundation models, alignment, geometric and equivariant ML, learning under data scarcity." data-fr="Apprentissage profond, apprentissage par renforcement, modèles de fondation, alignement, ML géométrique et équivariant, apprentissage en régime de données rares.">Deep learning, reinforcement learning, foundation models, alignment, geometric and equivariant ML, learning under data scarcity.</p>
           </div>
           <div class="sec-card-back">
             <div>
-              <div class="label">SEC 05 · Status</div>
-              <div class="heading">Section editor: to be announced</div>
-              <div class="meta-text">Submissions open at launch (Q4 2026).</div>
+              <div class="label" data-en="We look for" data-fr="Ce que nous cherchons">We look for</div>
+              <div class="heading" data-en="Honest baselines. Real ablations. Theory welcome. Benchmark-chasing is not." data-fr="Baselines honnêtes. Ablations réelles. Théorie bienvenue. La course au benchmark non.">Honest baselines. Real ablations. Theory welcome. Benchmark-chasing is not.</div>
+              <div class="meta-text" data-en="Reproducibility is a submission requirement, not an afterword." data-fr="La reproductibilité est une condition de soumission, pas une annexe.">Reproducibility is a submission requirement, not an afterword.</div>
             </div>
-            <a class="back-cta" href="#authors">Submit to this section →</a>
+            <a class="back-cta" href="submit.html" data-en="Submit to this section →" data-fr="Soumettre à cette section →">Submit to this section →</a>
           </div>
         </div>
       </div>
@@ -851,16 +282,16 @@ footer a:hover { color: var(--burgundy); text-decoration-color: var(--burgundy);
           <div class="sec-card-front">
             <div class="sec-icon" aria-hidden="true"><svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><g fill="currentColor"><path d="M 22 14 L 23 13 L 26 13 L 30 12 L 34 13 L 37 13 L 39 14 L 40 15 L 41 17 L 43 19 L 44 22 L 43 24 L 44 27 L 46 30 L 44 33 L 41 36 L 39 40 L 37 44 L 36 47 L 34 49 L 32 50 L 30 49 L 28 46 L 26 43 L 25 39 L 23 35 L 22 31 L 22 27 L 20 23 L 18 19 L 19 16 L 21 14 Z"/></g></svg></div>
             <div class="num">SEC 06 · CROSS-CUTTING</div>
-            <h4>Mathematical Sciences for Society</h4>
-            <p>Methodologically rigorous applications across health, education, agriculture, climate, finance, and public policy — anchored in African and Global-South contexts.</p>
+            <h4 data-en="Mathematical Sciences for Society" data-fr="Sciences mathématiques pour la société">Mathematical Sciences for Society</h4>
+            <p data-en="Methodologically rigorous applications across health, education, agriculture, climate, finance, and public policy — anchored in African and Global-South contexts." data-fr="Applications méthodologiquement rigoureuses en santé, éducation, agriculture, climat, finance et politique publique — ancrées dans des contextes africains et des Suds globaux.">Methodologically rigorous applications across health, education, agriculture, climate, finance, and public policy — anchored in African and Global-South contexts.</p>
           </div>
           <div class="sec-card-back">
             <div>
-              <div class="label">SEC 06 · Status</div>
-              <div class="heading">Section editor: to be announced</div>
-              <div class="meta-text">Submissions open at launch (Q4 2026).</div>
+              <div class="label" data-en="We look for" data-fr="Ce que nous cherchons">We look for</div>
+              <div class="heading" data-en="Rigorous methods on African or Global-South problems. Shareable data. Named stakeholders." data-fr="Méthodes rigoureuses sur des problèmes africains ou des Suds. Données partageables. Parties prenantes nommées.">Rigorous methods on African or Global-South problems. Shareable data. Named stakeholders.</div>
+              <div class="meta-text" data-en="Methodological novelty is still required. Application alone is not enough." data-fr="La nouveauté méthodologique reste exigée. L'application seule ne suffit pas.">Methodological novelty is still required. Application alone is not enough.</div>
             </div>
-            <a class="back-cta" href="#authors">Submit to this section →</a>
+            <a class="back-cta" href="submit.html" data-en="Submit to this section →" data-fr="Soumettre à cette section →">Submit to this section →</a>
           </div>
         </div>
       </div>
@@ -869,16 +300,16 @@ footer a:hover { color: var(--burgundy); text-decoration-color: var(--burgundy);
           <div class="sec-card-front">
             <div class="sec-icon" aria-hidden="true"><svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M 20 18 L 10 30 L 20 42"/><line x1="35" y1="14" x2="25" y2="46" stroke-width="1.6"/><path d="M 40 18 L 50 30 L 40 42"/></svg></div>
             <div class="num">SEC 07 · CROSS-CUTTING</div>
-            <h4>Software and Data Papers</h4>
-            <p>Citable software releases and curated datasets with rigorous documentation, reproducibility audits, and impact statements.</p>
+            <h4 data-en="Software and Data Papers" data-fr="Articles de logiciel et de données">Software and Data Papers</h4>
+            <p data-en="Citable software releases and curated datasets with rigorous documentation, reproducibility audits, and impact statements." data-fr="Versions logicielles citables et jeux de données curés avec documentation rigoureuse, audits de reproductibilité et déclarations d'impact.">Citable software releases and curated datasets with rigorous documentation, reproducibility audits, and impact statements.</p>
           </div>
           <div class="sec-card-back">
             <div>
-              <div class="label">SEC 07 · Status</div>
-              <div class="heading">Section editor: to be announced</div>
-              <div class="meta-text">Submissions open at launch (Q4 2026).</div>
+              <div class="label" data-en="We look for" data-fr="Ce que nous cherchons">We look for</div>
+              <div class="heading" data-en="Working software or well-curated data. Tests. Versioning. A real impact statement." data-fr="Logiciel fonctionnel ou données bien curées. Tests. Versionnage. Un véritable énoncé d'impact.">Working software or well-curated data. Tests. Versioning. A real impact statement.</div>
+              <div class="meta-text" data-en="A release without documentation, tests, and version control is not citable." data-fr="Une publication sans documentation, tests ni gestion de version n'est pas citable.">A release without documentation, tests, and version control is not citable.</div>
             </div>
-            <a class="back-cta" href="#authors">Submit to this section →</a>
+            <a class="back-cta" href="submit.html" data-en="Submit to this section →" data-fr="Soumettre à cette section →">Submit to this section →</a>
           </div>
         </div>
       </div>
@@ -891,9 +322,10 @@ footer a:hover { color: var(--burgundy); text-decoration-color: var(--burgundy);
     <div class="eyebrow" data-en="Editorial Board" data-fr="Comité éditorial">Editorial Board</div>
     <h2 data-en="Founding members" data-fr="Membres fondateurs">Founding members</h2>
     <div class="board-note">
-      <strong>The founding editorial committee will be announced in Q3 2026.</strong> The journal is led by an Editor-in-Chief, two Co-Editors covering the methodological and applied sides, and 15 to 20 Associate Editors organized by section, with an international Advisory Board sitting alongside.
+      <strong data-en="The founding editorial committee will be announced in Q3 2026." data-fr="Le comité éditorial fondateur sera annoncé au T3 2026.">The founding editorial committee will be announced in Q3 2026.</strong>
+      <span data-en=" The journal is led by an Editor-in-Chief, two Co-Editors covering the methodological and applied sides, and 15 to 20 Associate Editors organized by section, with an international Advisory Board sitting alongside." data-fr=" La revue est dirigée par un rédacteur en chef, deux co-rédacteurs couvrant les versants méthodologique et appliqué, et 15 à 20 éditeurs associés organisés par section, avec un comité consultatif international à leurs côtés."> The journal is led by an Editor-in-Chief, two Co-Editors covering the methodological and applied sides, and 15 to 20 Associate Editors organized by section, with an international Advisory Board sitting alongside.</span>
       <br><br>
-      The committee deliberately balances Anglophone, Francophone, and Lusophone Africa, the African diaspora, and international partners, with explicit gender-parity targets.
+      <span data-en="The committee deliberately balances Anglophone and Francophone Africa, the African diaspora, and international partners, with explicit gender-parity targets. Lusophone representation is a priority for the second cohort." data-fr="Le comité équilibre délibérément l'Afrique anglophone et francophone, la diaspora africaine et des partenaires internationaux, avec des objectifs explicites de parité de genre. La représentation lusophone est une priorité pour la seconde cohorte.">The committee deliberately balances Anglophone and Francophone Africa, the African diaspora, and international partners, with explicit gender-parity targets. Lusophone representation is a priority for the second cohort.</span>
     </div>
   </div>
 </section>
@@ -904,16 +336,20 @@ footer a:hover { color: var(--burgundy); text-decoration-color: var(--burgundy);
     <h2 data-en="What is happening" data-fr="Où en sommes-nous">What is happening</h2>
     <div class="news-list">
       <div class="news-item">
+        <span class="date">2026-12-13</span>
+        <span class="entry" data-en="Full French translation across the landing page; dedicated About, Policies, and Submit pages published; DOAJ-conformant policies draft online." data-fr="Traduction française complète de la page d'accueil ; pages dédiées À propos, Politiques et Soumission mises en ligne ; politiques conformes DOAJ publiées en version préliminaire.">Full French translation across the landing page; dedicated About, Policies, and Submit pages published; DOAJ-conformant policies draft online.</span>
+      </div>
+      <div class="news-item">
         <span class="date">2026-06-29</span>
-        <span class="entry">Public landing site live at <code>afrjour-of-math-dasci.github.io</code>.</span>
+        <span class="entry" data-en="Public landing site live at " data-fr="Site d'accueil public en ligne à "><span data-en="Public landing site live at " data-fr="Site d'accueil public en ligne à ">Public landing site live at </span><code>afrjour-of-math-dasci.github.io</code>.</span>
       </div>
       <div class="news-item">
         <span class="date">2026-06-03</span>
-        <span class="entry">LaTeX article template v1.5 finalized; ships with the founder dossier.</span>
+        <span class="entry" data-en="LaTeX article template v1.5 finalized; ships with the founder dossier." data-fr="Modèle LaTeX d'article v1.5 finalisé ; livré avec le dossier fondateur.">LaTeX article template v1.5 finalized; ships with the founder dossier.</span>
       </div>
       <div class="news-item">
         <span class="date">2026-05-10</span>
-        <span class="entry">Founding declaration in circulation; lighthouse colleagues being contacted. Editorial board commitments expected by Q3 2026.</span>
+        <span class="entry" data-en="Founding declaration in circulation; lighthouse colleagues being contacted. Editorial board commitments expected by Q3 2026." data-fr="Déclaration fondatrice en circulation ; collègues de référence contactés. Engagements du comité éditorial attendus d'ici le T3 2026.">Founding declaration in circulation; lighthouse colleagues being contacted. Editorial board commitments expected by Q3 2026.</span>
       </div>
     </div>
   </div>
@@ -923,79 +359,44 @@ footer a:hover { color: var(--burgundy); text-decoration-color: var(--burgundy);
   <div class="container">
     <div class="eyebrow" data-en="For authors" data-fr="Pour les auteurs">For authors</div>
     <h2 data-en="Submission" data-fr="Soumission">Submission</h2>
-    <p>Submissions open in Q4 2026 via Open Journal Systems. We aim for a 16-week median from submission to first decision. Double-blind, two reviewers per manuscript.</p>
-    <p>At acceptance, authors deposit data and code in a citable open repository (Zenodo or institutional). Articles are published under CC BY 4.0; authors keep copyright. No fees for authors, no fees for readers.</p>
+    <p data-en="Submissions open in Q4 2026 via Open Journal Systems. We aim for a 16-week median from submission to first decision. Double-blind, two reviewers per manuscript." data-fr="Les soumissions ouvrent au T4 2026 via Open Journal Systems. Nous visons une médiane de 16 semaines entre la soumission et la première décision. Double aveugle, deux relecteurs par manuscrit.">Submissions open in Q4 2026 via Open Journal Systems. We aim for a 16-week median from submission to first decision. Double-blind, two reviewers per manuscript.</p>
+    <p data-en="At acceptance, authors deposit data and code in a citable open repository (Zenodo or institutional). Articles are published under CC BY 4.0; authors keep copyright. No fees for authors, no fees for readers." data-fr="À l'acceptation, les auteurs déposent données et code dans un dépôt ouvert citable (Zenodo ou institutionnel). Les articles sont publiés sous licence CC BY 4.0 ; les auteurs conservent leurs droits. Aucun frais pour les auteurs, aucun frais pour les lecteurs.">At acceptance, authors deposit data and code in a citable open repository (Zenodo or institutional). Articles are published under CC BY 4.0; authors keep copyright. No fees for authors, no fees for readers.</p>
+    <p><a href="submit.html" data-en="Full author guidelines →" data-fr="Directives complètes pour les auteurs →">Full author guidelines →</a></p>
 
     <div class="cta">
       <div>
-        <div class="hd">Be notified</div>
-        <div class="ttl">Submissions open Q4 2026. Be the first to know when the journal launches.</div>
+        <div class="hd" data-en="Be notified" data-fr="Être notifié">Be notified</div>
+        <div class="ttl" data-en="Submissions open Q4 2026. Be the first to know when the journal launches." data-fr="Les soumissions ouvrent au T4 2026. Soyez informé en premier du lancement.">Submissions open Q4 2026. Be the first to know when the journal launches.</div>
+        <div class="cta-note" data-en="Email editor@ajmds.africa with subject &laquo;Launch notification&raquo;." data-fr="Écrivez à editor@ajmds.africa avec pour objet « Notification de lancement »."><!-- fallback contact until domain is active: ai.technipreneurs@gmail.com -->Email editor@ajmds.africa with subject «Launch notification».</div>
       </div>
-      <form class="cta-form" action="#" method="post" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Thank you ✓';">
-        <input type="email" name="email" placeholder="your.name@institution.org" required>
-        <button type="submit">Notify me</button>
-      </form>
+      <a class="cta-btn" href="mailto:editor@ajmds.africa?subject=AJMDS%20launch%20notification" data-en="Notify me" data-fr="Me notifier">Notify me</a>
     </div>
   </div>
 </section>
 
+</main>
+
 <footer>
   <div class="container">
     <div>
-      <a href="#scope">Aims &amp; Scope</a> &nbsp;·&nbsp;
-      <a href="#authors">Author guidelines</a> &nbsp;·&nbsp;
-      <a href="mailto:ai.technipreneurs@gmail.com">Contact</a>
+      <a href="#scope" data-en="Aims &amp; Scope" data-fr="Objectifs et portée">Aims &amp; Scope</a> &nbsp;·&nbsp;
+      <a href="about.html" data-en="About" data-fr="À propos">About</a> &nbsp;·&nbsp;
+      <a href="policies.html" data-en="Policies" data-fr="Politiques">Policies</a> &nbsp;·&nbsp;
+      <a href="submit.html" data-en="Author guidelines" data-fr="Directives auteurs">Author guidelines</a> &nbsp;·&nbsp;
+      <a href="feed.xml" data-en="Updates feed" data-fr="Flux d'actualités">Updates feed</a> &nbsp;·&nbsp;
+      <a href="mailto:editor@ajmds.africa" data-en="Contact" data-fr="Contact">Contact</a>
     </div>
     <div class="foot-brand">
       <img src="ajmds-logo.svg" alt="AJMDS — African Journal of Mathematics and Data Science" width="320">
-      <div class="foot-meta">Diamond Open Access · CC BY 4.0 · ISSN: pending</div>
+      <div class="foot-meta">
+        <span data-en="Published by" data-fr="Édité par">Published by</span> <strong>AIRINA-Labs</strong><br>
+        Diamond Open Access · CC BY 4.0 · <span data-en="ISSN: pending" data-fr="ISSN : en cours">ISSN: pending</span>
+      </div>
     </div>
   </div>
 </footer>
 
-<script>
-  // === Flip cards ===
-  document.querySelectorAll('.sec-card').forEach(card => {
-    card.addEventListener('click', (e) => {
-      if (e.target.closest('.back-cta')) return;
-      card.classList.toggle('flipped');
-    });
-    card.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        card.classList.toggle('flipped');
-      }
-    });
-  });
-
-  // === Dark mode toggle ===
-  const root = document.documentElement;
-  const themeToggle = document.getElementById('themeToggle');
-  const savedTheme = localStorage.getItem('ajmds-theme');
-  if (savedTheme === 'dark') root.classList.add('dark');
-  themeToggle.addEventListener('click', () => {
-    root.classList.toggle('dark');
-    localStorage.setItem('ajmds-theme', root.classList.contains('dark') ? 'dark' : 'light');
-  });
-
-  // === Language switcher ===
-  const langEN = document.getElementById('langEN');
-  const langFR = document.getElementById('langFR');
-  function setLanguage(lang) {
-    document.documentElement.lang = lang;
-    document.querySelectorAll('[data-en]').forEach(el => {
-      const text = el.dataset[lang];
-      if (text !== undefined) el.innerHTML = text;
-    });
-    langEN.classList.toggle('active', lang === 'en');
-    langFR.classList.toggle('active', lang === 'fr');
-    localStorage.setItem('ajmds-lang', lang);
-  }
-  langEN.addEventListener('click', (e) => { e.preventDefault(); setLanguage('en'); });
-  langFR.addEventListener('click', (e) => { e.preventDefault(); setLanguage('fr'); });
-  const savedLang = localStorage.getItem('ajmds-lang');
-  if (savedLang === 'fr') setLanguage('fr');
-</script>
+<script src="assets/script.js" defer></script>
 
 </body>
 </html>

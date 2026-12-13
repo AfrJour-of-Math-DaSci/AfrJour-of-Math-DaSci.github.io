@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>AJMDS — Updates</title>
+  <subtitle>African Journal of Mathematics and Data Science: launch and editorial updates.</subtitle>
+  <link href="https://afrjour-of-math-dasci.github.io/feed.xml" rel="self"/>
+  <link href="https://afrjour-of-math-dasci.github.io/"/>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <id>https://afrjour-of-math-dasci.github.io/</id>
+  <author>
+    <name>AJMDS Editorial Office</name>
+    <email>editor@ajmds.africa</email>
+  </author>
+  <rights>CC BY 4.0</rights>
+
+  <entry>
+    <title>Site expansion: French translation, dedicated About / Policies / Submit pages, DOAJ-conformant policies draft</title>
+    <link href="https://afrjour-of-math-dasci.github.io/#news"/>
+    <id>tag:afrjour-of-math-dasci.github.io,2026-12-13:site-expansion</id>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <published>2026-12-13T00:00:00Z</published>
+    <summary>Full French translation across the landing page; dedicated About, Policies, and Submit pages published; DOAJ-conformant policies draft online.</summary>
+  </entry>
+
+  <entry>
+    <title>Public landing site live</title>
+    <link href="https://afrjour-of-math-dasci.github.io/"/>
+    <id>tag:afrjour-of-math-dasci.github.io,2026-06-29:landing-live</id>
+    <updated>2026-06-29T00:00:00Z</updated>
+    <published>2026-06-29T00:00:00Z</published>
+    <summary>Public landing site live at afrjour-of-math-dasci.github.io.</summary>
+  </entry>
+
+  <entry>
+    <title>LaTeX article template v1.5 finalized</title>
+    <link href="https://afrjour-of-math-dasci.github.io/submit.html"/>
+    <id>tag:afrjour-of-math-dasci.github.io,2026-06-03:latex-template-v1.5</id>
+    <updated>2026-06-03T00:00:00Z</updated>
+    <published>2026-06-03T00:00:00Z</published>
+    <summary>LaTeX article template v1.5 finalized; ships with the founder dossier.</summary>
+  </entry>
+
+  <entry>
+    <title>Founding declaration in circulation</title>
+    <link href="https://afrjour-of-math-dasci.github.io/about.html"/>
+    <id>tag:afrjour-of-math-dasci.github.io,2026-05-10:founding-declaration</id>
+    <updated>2026-05-10T00:00:00Z</updated>
+    <published>2026-05-10T00:00:00Z</published>
+    <summary>Founding declaration in circulation; lighthouse colleagues being contacted. Editorial board commitments expected by Q3 2026.</summary>
+  </entry>
+</feed>
